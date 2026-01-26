@@ -1,11 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Beauty Zone</title>
-         <!-- Styles -->
-<link rel="stylesheet" href="./css/styles-bz.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/styles-bz.css" />
   </head>
   <body>
     <header>
@@ -15,7 +15,9 @@
         <ul>
           <li><a class="header-link" href="#section-about">Про нас</a></li>
           <li><a class="header-link" href="#section-why-we">Чому ми</a></li>
-          <li><a class="header-link" href="#section-procedures">Наші процедури</a></li>
+          <li>
+            <a class="header-link" href="#section-procedures">Наші процедури</a>
+          </li>
           <li><a class="header-link" href="#section-contacts">Контакти</a></li>
         </ul>
       </nav>
@@ -36,20 +38,25 @@
     <main>
       <section>
         <p>Косметологічна клініка</p>
-        <h1 class="hero-title">beauty zone</h1>
+        <h1 lang="en" class="hero-title">beauty zone</h1>
         <button class="button-primary" type="button">Замовити дзвінок</button>
-        <p class="hero-text">Запишись та отримай безкоштовну консультацію нашого косметолога</p>
+        <p class="hero-text">
+          Запишись та отримай безкоштовну консультацію нашого косметолога
+        </p>
       </section>
       <section id="section-about">
-        <h2 class="section-title">Перевтілюйтесь в <span>beauty zone!</span></h2>
-        <p>
+        <h2 class="section-title">
+          Перевтілюйтесь в <span class="accent" lang="en">beauty zone!</span>
+        </h2>
+        <p class="about-text">
           Наша косметологічна клініка пропонує вам професійні послуги з догляду
           за шкірою обличчя та тіла.
         </p>
-        <p>
-          B <span> beauty zone</span> ми гарантуємо найвищі стандарти якості та
-          приємний сервіс. Наші косметологічні процедури та препарати допоможуть
-          вам підтримувати свою красу та молодість. З нами краса назавжди!
+        <p class="about-text">
+          B <span class="accent" lang="en"> beauty zone</span> ми гарантуємо
+          найвищі стандарти якості та приємний сервіс. Наші косметологічні
+          процедури та препарати допоможуть вам підтримувати свою красу та
+          молодість. З нами краса назавжди!
         </p>
         <ul>
           <li>
@@ -68,7 +75,7 @@
       </section>
       <section id="section-why-we">
         <h2 class="section-title">Чому люди <span>обирають нас</span></h2>
-        <ul>
+        <ul class="why-we-text">
           <li>
             <article aria-label="icons:materials-science">
               <p>
@@ -97,20 +104,20 @@
       </section>
       <section id="section-procedures">
         <h2 class="section-title">Наші <span>процедури</span></h2>
-        <ul>
+        <ul">
           <li>
             <article>
-              <h3>Маски для обличчя</h3>
+              <h3 class="procedures-title">Маски для обличчя</h3>
             </article>
           </li>
           <li>
             <article>
-              <h3>Ін'єкції для обличчя</h3>
+              <h3 class="procedures-title">Ін'єкції для обличчя</h3>
             </article>
           </li>
           <li>
             <article>
-              <h3>Очищення обличчя</h3>
+              <h3 class="procedures-title">Очищення обличчя</h3>
             </article>
           </li>
         </ul>
@@ -125,7 +132,9 @@
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
         ></iframe>
-        <p>Запишіться безкоштовно та отримайте подарунок</p>
+        <h3 class="recording-title">
+          Запишіться безкоштовно та отримайте подарунок
+        </h3>
       </section>
     </main>
     <footer>
@@ -133,20 +142,32 @@
         <a href="./index.html"></a>
         <img src="./images/logo.svg" alt="логотип косметологічної клінікі" />
         <ul>
-          <li><a href="#section-about">Про нас</a></li>
-          <li><a href="#section-why-we">Чому ми</a></li>
-          <li><a href="#section-procedures">Наші процедури</a></li>
-          <li><a href="#section-contacts">Контакти</a></li>
+          <li><a class="footer-link" href="#section-about">Про нас</a></li>
+          <li><a class="footer-link" href="#section-why-we">Чому ми</a></li>
+          <li>
+            <a class="footer-link" href="#section-procedures">Наші процедури</a>
+          </li>
+          <li><a class="footer-link" href="#section-contacts">Контакти</a></li>
         </ul>
       </nav>
       <address>
         <ul>
-          <li><a href="tel:+38(096)0000007">+ 38 (096) 000 00 07</a></li>
           <li>
-            <a href="mailto:beautyzone@gmail.com">beautyzone@gmail.com</a>
+            <a class="footer-link" href="tel:+38(096)0000007"
+              >+ 38 (096) 000 00 07</a
+            >
           </li>
           <li>
-            <a href="https://maps.app.goo.gl/s3R2TcHFkZVkQfYo9" target="_blank">
+            <a class="footer-link" href="mailto:beautyzone@gmail.com"
+              >beautyzone@gmail.com</a
+            >
+          </li>
+          <li>
+            <a
+              class="footer-link"
+              href="https://maps.app.goo.gl/s3R2TcHFkZVkQfYo9"
+              target="_blank"
+            >
               Україна, м. Київ, вул. Тараса Шевченка 5</a
             >
           </li>
@@ -154,8 +175,10 @@
           <!-- <li><a href="#">icon-facebook</a></li> -->
           <!-- <li><a href="#">icon-instagr</a></li> -->
         </ul>
-        <a href="#" target="_blank">Політика конфіденційності</a>
-        <p>&copy; 2022 Дані захищені</p>
+        <a class="footer-link" href="#" target="_blank"
+          >Політика конфіденційності</a
+        >
+        <p class="adress-copyright">&copy; 2022 Дані захищені</p>
       </address>
     </footer>
   </body>
